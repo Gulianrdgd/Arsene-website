@@ -10,7 +10,7 @@
 		{
 			n: '02',
 			t: 'AI waar het loont',
-			b: 'Ik denk mee over nieuwe AI-mogelijkheden en maak je bedrijf AI-ready. Niet omdat het hip is, maar omdat het je werk scheelt.'
+			b: 'Ik denk mee over nieuwe AI-mogelijkheden en maak je bedrijf AI-ready. Echt werk besparen en niet meegaan met de hype.'
 		},
 		{
 			n: '03',

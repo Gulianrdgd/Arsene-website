@@ -1,5 +1,5 @@
 <script lang="ts">
-	import logoDark from '$lib/assets/logo-dark.svg';
+	import logoDark from '$lib/assets/logo-dark.png';
 </script>
 
 <footer class="bg-teal-deep px-10 py-6">

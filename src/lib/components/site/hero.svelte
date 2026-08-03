@@ -1,6 +1,5 @@
 <script lang="ts">
 	import portrait from '$lib/assets/julian-hero.png';
-
 </script>
 
 <section class="mx-auto max-w-275 px-10 py-14">

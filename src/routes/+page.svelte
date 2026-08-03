@@ -31,7 +31,6 @@
 		name="twitter:description"
 		content="Ik denk graag mee over digitale infrastructuur die écht werkt. Van websites tot AI-oplossingen."
 	/>
-
 </svelte:head>
 
 <Header />

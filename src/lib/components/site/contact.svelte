@@ -11,7 +11,9 @@
 				Laten we praten.
 			</h2>
 			<p class="mt-5 max-w-[40ch] font-sans text-[16px] leading-[1.55] text-warm-800">
-				Ik ben altijd in voor een goed gesprek, geheel vrijblijvend. Of je nu een idee hebt, een probleem wilt bespreken of gewoon wilt kennismaken, stuur me een berichtje en we plannen een afspraak.
+				Ik ben altijd in voor een goed gesprek, geheel vrijblijvend. Of je nu een idee hebt, een
+				probleem wilt bespreken of gewoon wilt kennismaken, stuur me een berichtje en we plannen een
+				afspraak.
 			</p>
 		</div>
 
