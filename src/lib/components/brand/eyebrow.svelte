@@ -19,7 +19,7 @@
 
 <div
 	class={cn(
-		'font-mono text-[11px] font-medium uppercase tracking-[0.14em]',
+		'font-mono text-[11px] font-medium tracking-[0.14em] uppercase',
 		tone === 'dark' ? 'text-mint-bright' : 'text-mint-deep',
 		className
 	)}

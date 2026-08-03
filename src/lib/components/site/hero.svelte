@@ -4,7 +4,7 @@
 
 <section class="mx-auto max-w-275 px-10 py-14">
 	<div class="grid items-end gap-8 md:grid-cols-[1.05fr_0.95fr]">
-		<div class="pb-14 pt-12">
+		<div class="pt-12 pb-14">
 			<h1
 				class="mt-5 max-w-[15ch] font-sans font-bold tracking-tighter text-ink"
 				style="font-size: clamp(36px, 5.2vw, 60px); line-height: 1.0;"

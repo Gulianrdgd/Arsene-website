@@ -17,7 +17,7 @@
 	bind:ref
 	data-slot="checkbox"
 	class={cn(
-		'bg-surface border-warm-400 text-white data-checked:bg-mint data-checked:border-mint data-checked:text-white focus-visible:border-ink flex size-5 items-center justify-center rounded-xs border-[1.5px] transition-[background-color,border-color] duration-150 ease-[var(--ease-out)] group-has-disabled/field:opacity-50 peer relative shrink-0 outline-none after:absolute after:-inset-x-3 after:-inset-y-2 disabled:cursor-not-allowed disabled:opacity-50',
+		'peer relative flex size-5 shrink-0 items-center justify-center rounded-xs border-[1.5px] border-warm-400 bg-surface text-white transition-[background-color,border-color] duration-150 ease-[var(--ease-out)] outline-none group-has-disabled/field:opacity-50 after:absolute after:-inset-x-3 after:-inset-y-2 focus-visible:border-ink disabled:cursor-not-allowed disabled:opacity-50 data-checked:border-mint data-checked:bg-mint data-checked:text-white',
 		className
 	)}
 	bind:checked
@@ -27,7 +27,7 @@
 	{#snippet children({ checked, indeterminate })}
 		<div
 			data-slot="checkbox-indicator"
-			class="[&>svg]:size-3.5 grid place-content-center text-current transition-none"
+			class="grid place-content-center text-current transition-none [&>svg]:size-3.5"
 		>
 			{#if checked}
 				<CheckIcon />

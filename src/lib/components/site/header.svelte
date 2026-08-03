@@ -9,13 +9,13 @@
 	class="sticky top-0 z-20 flex items-center justify-between border-b border-warm-400/60 bg-paper/80 px-10 py-4 backdrop-blur-md backdrop-saturate-150"
 >
 	<a href="#top" class="transition-opacity hover:opacity-70" aria-label="arsene — naar boven">
-		<img src={logo} alt="arsene" width="104" height="26" class="h-6.5 w-auto select-none" />
+		<img src={logo} alt="arsene" class="h-5 w-auto select-none" />
 	</a>
 	<nav class="flex items-center gap-7">
 		{#each links as link (link.href)}
 			<a
 				href={link.href}
-				class="font-mono text-[11px] uppercase tracking-[0.14em] text-warm-800 no-underline transition-opacity hover:opacity-70 not-sm:hidden"
+				class="font-mono text-[11px] tracking-[0.14em] text-warm-800 uppercase no-underline transition-opacity not-sm:hidden hover:opacity-70"
 			>
 				{link.label}
 			</a>

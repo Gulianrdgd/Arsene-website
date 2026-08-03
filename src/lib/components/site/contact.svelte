@@ -25,7 +25,7 @@
 				<div class="flex items-center gap-3">
 					<Mail class="size-4 shrink-0 text-warm-600" />
 					<div class="flex flex-col">
-						<span class="font-mono text-[10px] uppercase tracking-[0.12em] text-warm-600"
+						<span class="font-mono text-[10px] tracking-[0.12em] text-warm-600 uppercase"
 							>E-mail</span
 						>
 						<span class="font-mono text-[14px] text-ink">info@arsene.nl</span>
@@ -56,7 +56,7 @@
 						/>
 					</svg>
 					<div class="flex flex-col">
-						<span class="font-mono text-[10px] uppercase tracking-[0.12em] text-warm-600"
+						<span class="font-mono text-[10px] tracking-[0.12em] text-warm-600 uppercase"
 							>LinkedIn</span
 						>
 						<span class="font-mono text-[14px] text-ink">julian-van-der-horst</span>
@@ -87,7 +87,7 @@
 						/>
 					</svg>
 					<div class="flex flex-col">
-						<span class="font-mono text-[10px] uppercase tracking-[0.12em] text-warm-600"
+						<span class="font-mono text-[10px] tracking-[0.12em] text-warm-600 uppercase"
 							>GitHub</span
 						>
 						<span class="font-mono text-[14px] text-ink">Gulianrdgd</span>

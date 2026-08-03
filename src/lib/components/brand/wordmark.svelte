@@ -16,7 +16,7 @@
 
 <span
 	class={cn(
-		'inline-flex items-baseline font-sans font-semibold leading-none tracking-[-0.04em]',
+		'inline-flex items-baseline font-sans leading-none font-semibold tracking-[-0.04em]',
 		tone === 'dark' ? 'text-teal-fg' : 'text-ink',
 		className
 	)}
