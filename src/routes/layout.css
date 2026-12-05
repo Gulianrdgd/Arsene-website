@@ -93,6 +93,59 @@
 	--sidebar-accent-foreground: var(--ink);
 	--sidebar-border: var(--warm-400);
 	--sidebar-ring: var(--ink);
+
+	/* — Page design tokens (TasteCode brand system). One block for the
+	     whole page: sections read colour, type, radius and spacing only
+	     through these variables. — */
+	--color-canvas: #f4f1e8;
+	--color-surface: #ffffff;
+	--color-surface-alt: #ebe7d8;
+	--color-text: #14120f;
+	--color-text-muted: #4d4a41;
+	--color-divider: #d8d3c2;
+	--color-control-border: #14120f;
+	--color-accent: #00b585;
+	--color-accent-hover: #00d49c;
+	--color-on-accent: #04241b;
+	--color-accent-text: #006b50;
+	--color-focus-ring: #14120f;
+	--color-marker: var(--mint-bright);
+	--color-slab-bright: var(--mint-bright);
+	--font-primary: 'Geist', sans-serif;
+	--font-secondary: 'Geist Mono', monospace;
+	--text-display: clamp(3rem, 1.2rem + 7.4vw, 7rem);
+	--text-h1: clamp(3rem, 1.2rem + 7.4vw, 7rem);
+	--text-h2: clamp(2.5rem, 1.3rem + 4.8vw, 6rem);
+	--text-h3: 1.375rem;
+	--text-body: 1.0625rem;
+	--text-small: 0.875rem;
+	--text-label: 0.6875rem;
+	/* Mono display line (contact email): sits between h3 and h2 so the
+	   14-character address fits a 7/12 column without wrapping. */
+	--text-display-mono: clamp(1.75rem, 1rem + 3.6vw, 4rem);
+	--radius-1: 2px;
+	--radius-2: 6px;
+	--radius-pill: 999px;
+	--space-section: clamp(4.5rem, 9vw, 8.5rem);
+	--space-gutter: clamp(1.25rem, 4vw, 2.5rem);
+	--space-stack: clamp(1.25rem, 2.4vw, 2rem);
+	--content-max: 1100px;
+}
+
+/* Dark in-page surface (the teal 'Zo help ik' slab and footer tone). */
+.surface-dark {
+	--color-canvas: #06120f;
+	--color-surface: #0a1a17;
+	--color-surface-alt: #1f2c29;
+	--color-text: #d9e8e4;
+	--color-text-muted: #b3c2be;
+	--color-divider: #384642;
+	--color-control-border: #7b8a86;
+	--color-accent: #2ee5ac;
+	--color-accent-hover: #52fdc2;
+	--color-on-accent: #06120f;
+	--color-accent-text: #2ee5ac;
+	--color-focus-ring: #2ee5ac;
 }
 
 @theme inline {
@@ -187,5 +240,68 @@
 			transparent 92%
 		);
 		padding: 0 0.25rem;
+		-webkit-box-decoration-break: clone;
+		box-decoration-break: clone;
+	}
+}
+
+/* ============================================================
+   MOTION VOCABULARY — three named reveals sharing one easing:
+   rise (text groups), media (portrait), wipe (marker / underline).
+   Everything defaults to its final, visible state.
+   ============================================================ */
+@keyframes reveal-rise {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+}
+@keyframes reveal-media {
+	from {
+		opacity: 0;
+		transform: translateY(28px);
+	}
+}
+@keyframes reveal-wipe {
+	from {
+		background-size: 0% 100%;
+	}
+}
+
+/* Hero entrance on load (CSS only, the site ships no client runtime). */
+.load-rise {
+	animation: reveal-rise 560ms var(--ease-out) both;
+	animation-delay: calc(var(--i, 0) * 70ms);
+}
+.load-media {
+	animation: reveal-media 720ms var(--ease-out) 190ms both;
+}
+.marker.load-wipe {
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	animation: reveal-wipe 700ms var(--ease-out) 600ms both;
+}
+
+/* Scroll reveal companion: the contact email underline wipes in once its
+   group plays (static/reveal.js sets and clears data-reveal-pending). */
+.underline-wipe {
+	transform-origin: left center;
+	transition: transform 600ms var(--ease-out) 420ms;
+}
+[data-reveal-pending] .underline-wipe {
+	transform: scaleX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.load-rise,
+	.load-media,
+	.marker.load-wipe {
+		animation: none;
+	}
+	.underline-wipe {
+		transition: none;
+	}
+	[data-reveal-pending] .underline-wipe {
+		transform: none;
 	}
 }

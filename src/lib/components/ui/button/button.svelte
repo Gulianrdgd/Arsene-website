@@ -13,8 +13,7 @@
 				default: 'bg-primary text-primary-foreground border-primary hover:bg-ink hover:border-ink',
 				outline: 'border-ink bg-transparent text-ink hover:bg-ink hover:text-paper',
 				ghost: 'bg-transparent text-ink hover:bg-paper-2',
-				accent:
-					'bg-mint text-[#04241b] border-mint hover:bg-mint-deep hover:text-white hover:border-mint-deep',
+				accent: 'bg-mint text-[#04241b] border-mint hover:bg-mint-2 hover:border-mint-2',
 				secondary: 'bg-secondary text-secondary-foreground border-secondary hover:bg-paper-2',
 				destructive: 'bg-destructive text-white border-destructive hover:opacity-90',
 				link: 'border-transparent text-ink underline-offset-4 hover:underline'
