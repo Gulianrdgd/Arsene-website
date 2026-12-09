@@ -1,6 +1,4 @@
 <script lang="ts">
-	import Eyebrow from '$lib/components/brand/eyebrow.svelte';
-
 	const steps = [
 		{
 			n: '01',
@@ -23,7 +21,6 @@
 <section id="help" class="help surface-dark">
 	<div class="help-inner">
 		<header class="help-head" data-reveal="rise">
-			<Eyebrow num="01" tone="dark">Zo help ik</Eyebrow>
 			<h2 class="help-title">Van vastzitten naar vooruit.</h2>
 		</header>
 
@@ -53,7 +50,6 @@
 
 	.help-title {
 		max-width: 6.5em;
-		margin-top: var(--space-stack);
 		font-family: var(--font-primary);
 		font-size: var(--text-h2);
 		font-weight: 700;

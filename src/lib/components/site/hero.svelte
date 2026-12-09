@@ -24,8 +24,8 @@
 		<div class="hero-copy">
 			<p class="hero-intro load-rise" style="--i: 2">
 				Alles gaat digitaal en steeds makkelijker, maar jij zit vast aan oude websites en systemen
-				die niet samenwerken. Ik ben Julian van der Horst en ik bedenk slimme oplossingen en denk met je mee over
-				waar AI in jouw bedrijf écht iets oplost.
+				die niet samenwerken. Ik ben Julian van der Horst en ik bedenk slimme oplossingen en denk
+				met je mee over waar AI in jouw bedrijf écht iets oplost.
 			</p>
 			<div class="hero-actions load-rise" style="--i: 3">
 				<Button size="lg" arrow href="#contact">Neem contact op</Button>

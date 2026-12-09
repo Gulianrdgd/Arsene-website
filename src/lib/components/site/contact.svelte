@@ -1,5 +1,4 @@
 <script lang="ts">
-	import Eyebrow from '$lib/components/brand/eyebrow.svelte';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import { ArrowUpRight } from '@lucide/svelte';
 
@@ -21,7 +20,6 @@
 	<div class="contact-inner">
 		<div class="contact-head" data-reveal="rise">
 			<div class="contact-rule-row">
-				<Eyebrow num="02" tone="ink">Contact</Eyebrow>
 				<span class="contact-rule" aria-hidden="true"></span>
 				<p class="contact-bracket">[ Bericht &gt; Afspraak &gt; Aan de slag ]</p>
 			</div>
